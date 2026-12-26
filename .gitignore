@@ -1,0 +1,22 @@
+# Godot 4+ cache and generated files
+.godot/
+
+# Local export outputs and credentials
+build/
+export.cfg
+*.pck
+*.x86_64
+*.exe
+*.zip
+
+# Stray editor directories (if created locally)
+export_templates/
+feature_profiles/
+script_templates/
+text_editor_themes/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
